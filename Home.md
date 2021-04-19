@@ -19,9 +19,16 @@ The typical airstrip is a single small runway and attached facilities. Navigatio
 
 ![](https://i.imgur.com/TJU5VBq.png)
 
-## Uses of Airstrips
+### Uses of Airstrips
 - They are scattered around Kerbin providing landing zones in nearly every Biome for conducting ground based science experiments
 - Contract packs that require ground side activities can be supported by; 
      - Air drops
      - Air lift of ground vehicles/personnel 
 - It's just really nice to have new locations to fly too.   
+
+## Harbours
+
+- A universal Universal Spawn Point for surface water launch is added to Each Naval Air Station in Kerbin Side Remastered.
+- Can be used to launch subs, boats and seaplanes. 
+- Useful as part of Kerbin Side Remastered GAP rescue missions.
+![](https://i.imgur.com/W0HDWmi.png)
