@@ -87,6 +87,8 @@ It's a good idea to move all of the newly created files into a permanent directo
 
 Any subsequent editing that you do the instances, group, or mapdecal in the future will be saved in their current folder locations. However, any new instances you add will be placed in the KK new Instance folder and will need to be moved as well after you are finished.  
 
-#Mission Accomplished
-You are now ready to use your new base. You can modify and make additions at any time. 
+# Mission Accomplished
+
+You are now ready to use your new base. You can modify and make additions at any time.
+ 
 ![](https://i.imgur.com/mMsK3P5.png)
