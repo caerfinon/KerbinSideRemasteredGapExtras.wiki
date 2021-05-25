@@ -3,12 +3,12 @@ Kerbal Konstructs is an amazing mod that let's you create your own bases and str
 # Gather Some Useful Tools
 There are two mods that I find essential for the creation of sites
 1. Waypoint Manager - Allows you to select locations in map mode where you would like to build a site
-2. Vessel Mover - Allows you to maneuver a Kerbal/Probe to the site location inorder to start the editing process quickly
+2. Vessel Mover - Allows you to maneuver a Kerbal/Probe to the site location in order to start the editing process quickly
 
 You should also have some kind of graphics editor you are familiar with if you want to create PNG logos for your launch sites. 
 
 # Pick Your Location
-The location of you site is a pretty individual one. Typically you pick a spot on the map that you think would make a good base, place a waypoint on it, warp until that location is in daylight, and then send a lone kerbal or a probe core to that location in order to start editing. 
+The location of you site is a pretty individual one. Typically you pick a spot on the map that you think would make a good base, place a waypoint on it, warp until that location is in daylight, and then send a lone kerbal or a probe core to that location in order to start editing. Note: When you are moving terrain or objects around in the KK editor if they pass through the vessel or lone kerbal you are using to open the editor it usually ends in explosions and death. Make sure you keep them out of harms way. 
 
 You can also edit a preexisting site. You just need to send your kerbal/probe to it's location to begin editing. 
 
@@ -29,7 +29,7 @@ Now do the following;
 Sometimes the terrain around your site is not level or has too much ground scatter on it. To correct this you can use a Map Decal. In you Statics Editor press the Edit Map Decals button. You will be presented a list of all the map decals that are currently active in Kerbal Konstructs. Use the Spawn new Map Decal button on the editor to create your new Map Decal.
 * Your new Map Decal will appear at the bottom of the current Map Decal list 
 * Give your new Map Decal a meaningful name 
-* Change the Radius value to the size you want the site to be. The default is 125 meters which is quite small. A 2500 meter runway would need a minimum radius of 1250 meters just to cover it. n this example I'm going to choose 3000 meters. The direction arrows will change to the radius size to show you the area your terrain changes effect.
+* Change the Radius value to the size you want the site to be. The default is 125 meters which is quite small. A 2500 meter runway would need a minimum radius of 1250 meters just to cover it. In this example I'm going to choose 3000 meters. The direction arrows will change to the radius size to show you the area your terrain changes effect.
 * The Absolute offset is the altitude above sea level that the Map Decal should be at. Snap to ground will place it at the current ground level.
 * The Height map determines the pattern that the terrain will be changed in. I've picked the SquarePlateauSloped map
 * I leave the other options as default. For more detailed information on what the other options are see: [MapDecal: Editor](https://github.com/GER-Space/Kerbal-Konstructs/wiki/MapDecal:-Editor )  and  [MapDecal: DecalMaps](https://github.com/GER-Space/Kerbal-Konstructs/wiki/MapDecal:-DecalMaps)
@@ -55,7 +55,7 @@ To make a launch site you need to edit the instance that you created that you wa
 * Press the Make Launchsite button in the Instance Editor dialog. 
 * Make a meaningful name for this launchsite as this will show up in the SPH/VAB base manager windows. You can also add a description.
 * In the Launchsite Editor you can determine the size and type of vehicles that can be launched here. The values you choose are completely up to you. 
-* The site category will let KK display the approriate Icon for the launchsite on the Map view. I have selected RocketPad (RP) for this site. 
+* The site category will let KK display the appropriate Icon for the launchsite on the Map view. I have selected RocketPad (RP) for this site. 
 * The site type with determine where vessels can originate from VAB, SPH, or any. I've selected VAB only.
 * Opening and closing costs are for career mod game and whether the base is hidden or has KK's ISL feature turned on are optional settings.  
 
