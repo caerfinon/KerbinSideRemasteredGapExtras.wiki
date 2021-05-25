@@ -10,6 +10,7 @@ You should also have some kind of graphics editor you are familiar with if you w
 # Pick Your Location
 The location of you site is a pretty individual one. Typically you pick a spot on the map that you think would make a good base, place a waypoint on it, warp until that location is in daylight, and then send a lone kerbal or a probe core to that location in order to start editing. Note: When you are moving terrain or objects around in the KK editor if they pass through the vessel or lone kerbal you are using to open the editor it usually ends in explosions and death. Make sure you keep them out of harms way. 
 
+
 You can also edit a preexisting site. You just need to send your kerbal/probe to it's location to begin editing. 
 
 # Create a Group
@@ -85,3 +86,7 @@ It's a good idea to move all of the newly created files into a permanent directo
 ![](https://i.imgur.com/PuCKu20.png)
 
 Any subsequent editing that you do the instances, group, or mapdecal in the future will be saved in their current folder locations. However, any new instances you add will be placed in the KK new Instance folder and will need to be moved as well after you are finished.  
+
+#Mission Accomplished
+You are now ready to use your new base. You can modify and make additions at any time. 
+![](https://i.imgur.com/mMsK3P5.png)
