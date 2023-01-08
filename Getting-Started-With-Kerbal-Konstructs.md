@@ -9,7 +9,7 @@ You should also have some kind of graphics editor you are familiar with if you w
 
 ## Notes for use with Parallax 2.0+
 
-Parallax 2.0 is a graphics mod that dramatically changes ground scatter of Kerbin and the other planets. Scatter comes in two types, the normal scatter like rocks and trees and the lower ground scatter that provides more detailed scatter within a radius of your active kerbal or vessel. Bothe of these affect Kerbal Konstructs sites. 
+Parallax 2.0 is a graphics mod that dramatically changes ground scatter of Kerbin and the other planets. Scatter comes in two types, the normal scatter like rocks and trees and the lower ground scatter that provides more detailed scatter within a radius of your active kerbal or vessel. Both of these affect Kerbal Konstructs sites. 
 
 * The Large scatter can be cleared from a location by using a MapDecal with a heightmap and the option to remove scatter set. See: [Modify the Terrain](https://github.com/caerfinon/KerbinSideRemasteredGapExtras/wiki/Getting-Started-With-Kerbal-Konstructs#modify-the-terrain-optional)
 * The lower scatter is not removed and as a result your ground statics will need to be placed 2-3 meters higher than the surface altitude to avoid the appearance that they are overgrown and abandoned. It is best to use statics that provide some type of Hexagon, Triangle, or other fixed base around them, as these can be elevated and still have visual ground elevation. 
