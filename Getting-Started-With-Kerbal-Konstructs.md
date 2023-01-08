@@ -5,7 +5,20 @@ There are two mods that I find essential for the creation of sites
 1. Waypoint Manager - Allows you to select locations in map mode where you would like to build a site
 2. Vessel Mover - Allows you to maneuver a Kerbal/Probe to the site location in order to start the editing process quickly
 
-You should also have some kind of graphics editor you are familiar with if you want to create PNG logos for your launch sites. 
+You should also have some kind of graphics editor you are familiar with if you want to create PNG logos for your launch sites.
+
+## Notes for use with Parallax 2.0+
+
+Parallax 2.0 is a graphics mod that dramatically changes ground scatter of Kerbin and the other planets. Scatter comes in two types, the normal scatter like rocks and trees and the lower ground scatter that provides more detailed scatter within a radius of your active kerbal or vessel. Bothe of these affect Kerbal Konstructs sites. 
+
+* The Large scatter can be cleared from a location by using a MapDecal with a heightmap and the option to remove scatter set. See: [Modify the Terrain](https://github.com/caerfinon/KerbinSideRemasteredGapExtras/wiki/Getting-Started-With-Kerbal-Konstructs#modify-the-terrain-optional)
+* The lower scatter is not removed and as a result your ground statics will need to be placed 2-3 meters higher than the surface altitude to avoid the appearance that they are overgrown and abandoned. It is best to use statics that provide some type of Hexagon, Triangle, or other fixed base around them, as these can be elevated and still have visual ground elevation. 
+
+### KK Site snapped to terrain with scatter
+![](https://i.imgur.com/zMTwNOgh.png)
+
+### KK Site raised 3 meters from terrain height
+![](https://i.imgur.com/TJ4auNBh.png)    
 
 # Pick Your Location
 The location of you site is a pretty individual one. Typically you pick a spot on the map that you think would make a good base, place a waypoint on it, warp until that location is in daylight, and then send a lone kerbal or a probe core to that location in order to start editing. Note: When you are moving terrain or objects around in the KK editor if they pass through the vessel or lone kerbal you are using to open the editor it usually ends in explosions and death. Make sure you keep them out of harms way. 
