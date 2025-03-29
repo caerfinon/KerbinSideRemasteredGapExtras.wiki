@@ -7,6 +7,10 @@ There are two mods that I find essential for the creation of sites
 
 You should also have some kind of graphics editor you are familiar with if you want to create PNG logos for your launch sites.
 
+## Notes for use with Parallax Continued 
+
+With the release of Parallax Continued it appears that the scatter issue is resolved by having the MapDecal of your KK site have the setting "RemoveScatter = True". Also, the new Parallax has a function to allow you to configure specifically mapped areas of scatter inclusion/exclsion. You can find details at this at the link [Scatters ‐ Stopping Scatters from Growing Inside Buildings](https://github.com/Gameslinx/Parallax-Continued/wiki/Scatters-%E2%80%90-Stopping-Scatters-from-Growing-Inside-Buildings)    
+
 ## Notes for use with Parallax 2.0+
 
 Parallax 2.0 is a graphics mod that dramatically changes ground scatter of Kerbin and the other planets. Scatter comes in two types, the normal scatter like rocks and trees and the lower ground scatter that provides more detailed scatter within a radius of your active kerbal or vessel. Both of these affect Kerbal Konstructs sites. 
